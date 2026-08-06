@@ -2,7 +2,7 @@ import { Avatar } from "../Components/Avatar";
 import { SocialButton } from "./SocialButton";
 export function TitleCard() {
     return (
-        <div className="text-center flex flex-col gap-2">
+        <div className="text-center flex flex-col gap-2  justify-center items-center ">
             <Avatar source="./daniel.jpeg" alt="Image" />
             <h1 className="font-extrabold text-5xl">Daniel Guerrero</h1>
             <p>Frontend Developer</p>

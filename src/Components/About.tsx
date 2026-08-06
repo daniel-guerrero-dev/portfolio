@@ -1,0 +1,9 @@
+export function About(){
+    return(
+        <div className="w-1/2 border rounded-2xl p-5 border-stone-500">
+            <p>Hi I'm Daniel.</p>
+            <p>I'm a software developer focused on building clean and responsive web applications. My current tech stack React, TypeScript, TailwindCSS and Node.js</p>
+            <p>When I’m not writing code, you'll usually find me tweaking my Linux setup, gaming or building software for personal use.</p>
+        </div>
+    )
+}
