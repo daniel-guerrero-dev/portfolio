@@ -1,9 +1,26 @@
-import { Project } from "./Project";
+import { Project } from './Project';
 
 export function Projects() {
-    return (
-        <div className="w-1/2 border rounded-2xl p-5 border-stone-500">
-            <Project image="/swords.png" alt="Swords icon" link="">Guild tracker for a raid team I run, contains a home page, sidebar navigation and a TanStack Table implementation, all built with shadcn primitives.</Project>
-        </div>
-    )
+  return (
+    <div className="flex flex-col w-1/2 border rounded-2xl p-5 border-stone-500 bg-stone-900 gap-5">
+      <Project
+        image="/swords.png"
+        alt="Swords icon"
+        link="https://xera-raid-tracker-flax.vercel.app/"
+      >
+        Guild tracker for a raid team I run, contains a home page, sidebar
+        navigation and a TanStack Table implementation, all built with shadcn
+        primitives.
+      </Project>
+      <Project
+        image="/rabbit.png"
+        alt="Rabbit icon"
+        link="https://bunnysite.vercel.app/"
+      >
+        Webapp that generates an image of a bunny, together with it's race and a
+        randomly generated name. It uses localStorage to simulate a backend for
+        the bunny.
+      </Project>
+    </div>
+  );
 }
