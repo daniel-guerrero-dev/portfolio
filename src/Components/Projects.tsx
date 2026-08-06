@@ -2,9 +2,10 @@ import { Project } from './Project';
 
 export function Projects() {
   return (
-    <div className="flex flex-col w-1/2 border rounded-2xl p-5 border-stone-500 bg-stone-900 gap-5">
+    <div className="flex flex-col w-1/2 border rounded-2xl p-5 border-stone-500 bg-stone-900 gap-5 lg:flex-row">
       <Project
         image="/swords.png"
+        title="Raid Team Tracker"
         alt="Swords icon"
         link="https://xera-raid-tracker-flax.vercel.app/"
       >
@@ -14,6 +15,7 @@ export function Projects() {
       </Project>
       <Project
         image="/rabbit.png"
+        title="Daily Bunny Generator"
         alt="Rabbit icon"
         link="https://bunnysite.vercel.app/"
       >

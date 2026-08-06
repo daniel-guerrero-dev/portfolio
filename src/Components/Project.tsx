@@ -1,16 +1,17 @@
 type ProjectProps = {
   image: string;
+  title: string;
   alt: string;
   link: string;
   children: string;
 };
 
-export function Project({ image, alt, link, children }: ProjectProps) {
+export function Project({ image, title, alt, link, children }: ProjectProps) {
   return (
     <div>
       <a
         href={link}
-        className="flex p-2 gap-2 cursor-pointer inset-shadow-sm inset-shadow-stone-700 hover:bg-stone-800"
+        className="flex p-2 gap-2 cursor-pointer inset-shadow-sm inset-shadow-stone-700 hover:bg-stone-800 items-center"
       >
         <img
           src={image}
@@ -19,7 +20,10 @@ export function Project({ image, alt, link, children }: ProjectProps) {
           height="80px"
           className="basis-full"
         />
-        <p>{children}</p>
+        <div className="flex flex-col gap-2">
+          <p className="font-extrabold text-2xl">{title}</p>
+          <p>{children}</p>
+        </div>
       </a>
     </div>
   );
