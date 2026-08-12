@@ -6,7 +6,7 @@ Personal portfolio showcasing my projects as a frontend developer using React, T
 
 ## About
 
-I'm a self-taught frontend developer focused on building clean and responsive webapps. My current stack is _React | Typescript | Vite | TaildwindCSS_
+I'm a self-taught frontend developer focused on building clean and responsive webapps. My current stack is _React | Typescript | Vite | TailwindCSS_
 
 ## Featured Projects
 

@@ -1,10 +1,10 @@
-import { About } from './Components/About';
-import { Projects } from './Components/Projects';
-import { TitleCard } from './Components/Titlecard';
+import { About } from "./Components/About";
+import { Projects } from "./Components/Projects";
+import { TitleCard } from "./Components/Titlecard";
 
 export function App() {
   return (
-    <div className="h-screen text-white flex flex-col items-center p-5 gap-5">
+    <div className="min-h-screen text-white flex flex-col items-center p-5 gap-5">
       <TitleCard />
       <div className="flex flex-col items-center gap-5">
         <About />

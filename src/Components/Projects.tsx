@@ -1,8 +1,8 @@
-import { Project } from './Project';
+import { Project } from "./Project";
 
 export function Projects() {
   return (
-    <div className="flex flex-col w-1/2 border rounded-2xl p-5 border-stone-500 bg-stone-900 gap-5 lg:flex-row">
+    <div className="flex flex-col w-[90%] sm:w-3/4 lg:w-1/2 border rounded-2xl p-5 border-stone-500 bg-stone-900 gap-5 lg:flex-row">
       <Project
         image="/swords.png"
         title="Raid Team Tracker"

@@ -12,6 +12,7 @@ export function Project({ image, title, alt, link, children }: ProjectProps) {
       <a
         href={link}
         className="flex p-2 gap-2 cursor-pointer inset-shadow-sm inset-shadow-stone-700 hover:bg-stone-800 transition-colors items-center"
+        target="_blank"
       >
         <img
           src={image}
