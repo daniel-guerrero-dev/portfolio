@@ -8,7 +8,7 @@ export function SocialButton({ social, alt, link }: SocialButtonProps) {
   return (
     <a
       href={link}
-      className="rounded-full p-1 bg-stone-600 cursor-pointer inline-flex items-center justify-center hover:bg-stone-500"
+      className="rounded-full p-1 bg-stone-600 cursor-pointer inline-flex items-center justify-center hover:bg-stone-500 transition-colors"
     >
       <img
         src={social}

@@ -1,25 +1,42 @@
-# This is my portfolio project repo
+# Daniel Guerrero - FrontEnd Developer Portfolio
 
-[Insert link here](link) <- Here's a live demo of it
+**Live demo:** [Insert link here](link) <- Here's a live demo of it
 
-It's made using Vite, React and Tailwindcss. It's a center hub for all my projects and for me to be able to showcase them in a single place together with live demos and explanations as to their functionality.
+Personal portfolio showcasing my projects as a frontend developer using React, Typescript, Tailwind and Vite.
+
+## About
+
+I'm a self-taught frontend developer focused on building clean and responsive webapps. My current stack is _React | Typescript | Vite | TaildwindCSS_
+
+## Featured Projects
+
+### Raid Team Tracker
+
+Guild Tracker and Speedrun Archive I run for a Guild Wars 2 Guild that I lead.
+Includes a home page and sidebar navigation, all built with shadcn/ui primitives.
+
+- **Live demo:** [https://xera-raid-tracker-flax.vercel.app](https://xera-raid-tracker-flax.vercel.app)
+- **Repository:** [https://github.com/daniel-guerrero-dev/xera-raid-tracker](https://github.com/daniel-guerrero-dev/xera-raid-tracker)
+
+### Daily Bunny Generator
+
+Web app that generates a random bunny image along with its race and a randomly generated name. Uses `localStorage` to simulate a backend.
+
+- **Live demo:** [https://bunnysite.vercel.app](https://bunnysite.vercel.app)
+- **Repository:** [https://github.com/daniel-guerrero-dev/Bunnysite](https://github.com/daniel-guerrero-dev/Bunnysite)
+
+## Tech Stack
+
+- React 19
+- TypeScript
+- Tailwind CSS v4
+- Vite
 
 # How to install
 
-Clone the repo
-
 ```bash
 git clone https://github.com/daniel-guerrero-dev/portfolio.git
-```
-
-Then install using npm
-
-```bash
+cd portfolio
 npm install
-```
-
-Then run
-
-```bash
 npm run dev
 ```

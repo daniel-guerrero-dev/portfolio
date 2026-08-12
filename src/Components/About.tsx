@@ -4,8 +4,8 @@ export function About() {
       <p>Hi I'm Daniel.</p>
       <p>
         I'm a software developer focused on building clean and responsive web
-        applications. My current tech stack React, TypeScript, TailwindCSS and
-        Vite.
+        applications. My current tech stack is React, TypeScript, TailwindCSS
+        and Vite.
       </p>
       <p>
         When I’m not writing code, you'll usually find me tweaking my Linux
