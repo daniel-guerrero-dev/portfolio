@@ -27,6 +27,14 @@ export function TitleCard() {
           alt="Whatsapp link"
           link="https://wa.me/573188361536"
         />
+        <a
+          href="/resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-full px-4 py-1 bg-stone-600 hover:bg-stone-500 transition-colors text-sm font-medium"
+        >
+          Resume
+        </a>
       </div>
     </div>
   );
