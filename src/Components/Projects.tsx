@@ -23,6 +23,16 @@ export function Projects() {
         randomly generated name. It uses localStorage to simulate a backend for
         the bunny.
       </Project>
+      <Project
+        image="/menu.png"
+        title="CV Maker"
+        alt="Paper icon"
+        link="https://cv-app-liard-two.vercel.app/"
+      >
+        Webapp that takes information provided by the user to format a CV like
+        form. It uses react hooks to dynamically modify the CV Preview based on
+        the user input.
+      </Project>
     </div>
   );
 }
